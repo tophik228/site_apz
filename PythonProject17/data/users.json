@@ -1,0 +1,18 @@
+{
+  "admin": {
+    "password": "952776ffd103a1e5e2280195e18dec3bb2e9d44a6aae92f92bd82cc06986a44f",
+    "email": "admin@school.ru",
+    "full_name": "admin",
+    "role": "admin",
+    "created_at": "2026-03-14 11:09:57",
+    "last_login": "2026-03-14 11:21:07"
+  },
+  "1212": {
+    "password": "fe131d81f3053468595825bf6550fbcddd27cec742c38035d607ca5b83d0c92f",
+    "email": "levlevitskij@gmail.com",
+    "full_name": "Сын ху Ни",
+    "role": "user",
+    "created_at": "2026-03-14 11:24:20",
+    "last_login": "2026-03-14 11:24:34"
+  }
+}
